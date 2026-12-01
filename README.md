@@ -30,6 +30,10 @@ The executable is `target\release\simple-wave-cutter.exe`.
 
 ## Notice
 
+You will need Microsoft's x64 Visual C++ Redistributable.
+
+Also, since this EXE file is not digitally signed, Windows may display a warning about the publisher after you download it.
+
 This work is AI slop. The creator and all related parties accept no responsibility for any use.
 
 ## License
@@ -69,6 +73,10 @@ cargo build --release
 実行ファイルは `target\release\simple-wave-cutter.exe` に生成されます。
 
 ### 注意書き
+
+Microsoftのx64 Visual C++ Redistributableが必要です。
+
+また、このexeは署名されていないため、ダウンロード後にWindowsが発行元の警告を表示する場合があります。
 
 本作品はAIスロップです。ご利用に際して製作者および関係者は一切の責任を負いません。
 
