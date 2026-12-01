@@ -1,0 +1,12 @@
+[package]
+name = "simple-wave-cutter"
+version = "1.0.0"
+edition = "2021"
+description = "A minimal Windows WAV and MP3 tail cutter"
+
+[profile.release]
+opt-level = "s"
+lto = true
+codegen-units = 1
+strip = true
+panic = "abort"
